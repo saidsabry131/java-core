@@ -1,0 +1,27 @@
+services:
+  java_app:
+    image: java_test
+    container_name: java_app
+    networks:
+      - db_network
+    depends_on:
+      - mysql_db
+
+  mysql_db:
+    image: mysql_test
+    container_name: mysql_db
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: jdbc_db
+    networks:
+      - db_network
+    volumes:
+      - db_data:/var/lib/mysql
+    ports:
+      - "3306:3306"
+
+networks:
+  db_network:
+
+volumes:
+  db_data:

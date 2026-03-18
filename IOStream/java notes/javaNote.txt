@@ -1,0 +1,36 @@
+A stream --> like pipes --> can represent many different kinds of sources and destinations,
+ including disk files, devices, other programs, and memory arrays
+
+ if data goes out of application --> outputStream --> write data
+  if data goes in the application --> inputStream --> read data
+
+first classification
+  1- low level stream
+  send data byte by byte
+
+
+low level classes
+            InputStream
+            OutputStream
+            FileInputStream
+            FileOutputStream
+
+  2- high level stream
+   streams enhance low-level streams by adding extra functionality,
+   such as buffering, data conversion, or object serialization.
+   They wrap around low-level streams to improve performance and usability.
+
+High level classes
+
+            BufferedReader
+            BufferedWriter
+            ObjectInputStream
+            ObjectOutputStream
+            PrintStream
+            PrintWriter
+            DataOutputStream --> Serializable
+            DataInputStream  --> Serializable
+
+
+
+secondary classification

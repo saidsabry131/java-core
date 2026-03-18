@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="814c89d4-a9ec-4a2a-ad5d-c58cf7679824" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../../Docker_course/images/container arch.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Docker_course/images/container to image.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Docker_course/images/container vs VM.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Docker_course/images/img.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../DSA.docx" beforeDir="false" afterPath="$PROJECT_DIR$/../../DSA.docx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../design patterns.docx" beforeDir="false" afterPath="$PROJECT_DIR$/../../design patterns.docx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../docx and books/s10990-007-9008-y.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../docx and books/spring security.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../docx and books/spring start here.pdf" beforeDir="false" afterPath="$PROJECT_DIR$/../../docx and books/spring start here.pdf" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../fawaryStudy.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../../fawaryStudy.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../spring docxx/hibernate-jsp.docx" beforeDir="false" afterPath="$PROJECT_DIR$/../../spring docxx/hibernate-jsp.docx" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;saidsabry131&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/saidsabry131/my_pdfs.git&quot;,
+    &quot;accountId&quot;: &quot;317518a0-e5f3-464e-be73-3aca883eef7f&quot;
+  }
+}</component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0
+}</component>
+  <component name="ProjectId" id="2yrFYom4zN4ZnwTVRPt0IdQL6A6" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="1" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Lec1Application.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "Spring Boot.Lec1Application.executor": "Run",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "D:/my_pdfs/spring start here/spring core/lec_1",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="Lec1Application" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="lec_1" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="org.example.lec_1.Lec1Application" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-fdfe4dae3a2d-intellij.indexing.shared.core-IU-243.22562.218" />
+        <option value="bundled-js-predefined-d6986cc7102b-deb605915726-JavaScript-IU-243.22562.218" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="814c89d4-a9ec-4a2a-ad5d-c58cf7679824" name="Changes" comment="" />
+      <created>1750584838650</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1750584838650</updated>
+      <workItem from="1750584839965" duration="2358000" />
+      <workItem from="1750590838605" duration="93000" />
+      <workItem from="1750667708522" duration="94000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
