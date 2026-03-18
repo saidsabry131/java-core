@@ -1,0 +1,15 @@
+# Maven
+target/
+*.jar
+*.war
+*.class
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+*.xml.bak
+
+# OS files
+.DS_Store
+Thumbs.db
