@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<project version="4">
-  <component name="com.obiscr.chatgpt.settings.EasyCodeState">
-    <option name="projectFiles" value="$PROJECT_DIR$/src/main/java/org/example/Entity/Question.java;D:/my_pdfs/java fundamentals/OOP/ASKme/src/main/java/org/example/Entity/User.java;D:/my_pdfs/java fundamentals/OOP/ASKme/src/main/java/org/example/Mapper/UserMapper.java;D:/my_pdfs/java fundamentals/OOP/ASKme/src/main/java/org/example/repository/FileImpRepo.java;D:/my_pdfs/java fundamentals/OOP/ASKme/src/main/java/org/example/repository/FileRepoInterface.java;D:/my_pdfs/java fundamentals/OOP/ASKme/src/main/java/org/example/repository/QuestionRepo.java;D:/my_pdfs/java fundamentals/OOP/ASKme/src/main/java/org/example/repository/UserFileRepo.java;D:/my_pdfs/java fundamentals/OOP/ASKme/src/main/java/org/example/service/AuthService.java;D:/my_pdfs/java fundamentals/OOP/ASKme/src/main/java/org/example/Main.java" />
-  </component>
-</project>
